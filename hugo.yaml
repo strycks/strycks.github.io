@@ -1,0 +1,33 @@
+baseURL: https://hantn.dev/
+title: Nguyen The Ngoc Ha
+theme: PaperMod
+enableRobotsTXT: true
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  homeInfoParams:
+    Title: "Hi, I'm Ha"
+    Content: >
+      IT undergrad at [VNU - University of Engineering and Technology](https://uet.vnu.edu.vn), Hanoi.
+      My interests include storage and distributed systems, operating systems.
+  socialIcons:
+    - { name: github, url: "https://github.com/strycks" }
+    - { name: linkedin, url: "https://linkedin.com/in/ngochanguyenthe" }
+    - { name: email, url: "mailto:ngochanguyenthe123@gmail.com" }
+
+menu:
+  main:
+    - { name: Posts, url: /posts/, weight: 1 }
+    - { name: CV, url: /cv.pdf, weight: 2 }
+
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['\[', '\]'], ['$$', '$$']]
+          inline: [['\(', '\)']]
