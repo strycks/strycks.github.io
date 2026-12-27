@@ -12,7 +12,7 @@ params:
     Title: "Hi, I'm Ha"
     Content: >
       IT undergrad at [VNU - University of Engineering and Technology](https://uet.vnu.edu.vn), Hanoi.
-      My interests include storage and distributed systems, operating systems.
+      My interests include storage and distributed systems, operating systems, networking.
   socialIcons:
     - { name: github, url: "https://github.com/strycks" }
     - { name: linkedin, url: "https://linkedin.com/in/ngochanguyenthe" }
