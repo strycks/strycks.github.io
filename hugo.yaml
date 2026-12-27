@@ -11,7 +11,7 @@ params:
   homeInfoParams:
     Title: "Hi, I'm Ha"
     Content: >
-      IT undergrad at [VNU - University of Engineering and Technology](https://uet.vnu.edu.vn), Hanoi.
+      IT undergrad at [VNU - University of Engineering and Technology](https://uet.vnu.edu.vn).
       My interests include storage and distributed systems, operating systems, networking.
   socialIcons:
     - { name: github, url: "https://github.com/strycks" }
