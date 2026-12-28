@@ -253,7 +253,7 @@ Finding the best thresholds is only a small part of what the simulator does. To 
 
 The tuned EWMA wins or ties here, but on the archive workload, recency is still cheaper for a few of the smaller object sizes. EWMA loses there mainly on objects that are written once and then barely read.
 
-No real policy can fully close the gap to the lower bound, since, I believe, none of them can see the future. But some reads can be predicted. If an object is read every week or every month, a policy could detect that period and move the object back to HOT before the next read. There is a [draft design for Ceph](https://github.com/ceph/ceph/pull/73695) that does this, using autocorrelation to find the period.
+No real policy can fully close the gap to the lower bound, since, I believe, none of them can see the future. But some reads can be predicted. If an object is read every week or every month, a policy could detect that period and move the object back to HOT before the next read. There is a [draft design for Ceph](https://github.com/ceph/ceph/pull/73695) (I contributed a small part of it) that proposes this, using autocorrelation to find the period.
 
 Binary search, prefix sums and difference arrays are nothing new if you do competitive programming, but it was nice to find a use for them in a storage project.
 
