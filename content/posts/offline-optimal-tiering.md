@@ -259,4 +259,4 @@ Binary search, prefix sums and difference arrays are nothing new if you do compe
 
 The full simulator is [on GitHub](https://github.com/strycks/rgw-intelligent-tiering/tree/main/algo) if you want to look around. Thanks for reading!
 
-P.S. Thanks to [Yang Tuấn Anh](https://www.yangtuananh.dev) for the valuable review. It helped me a lot with my first ever blog post.
+P.S. Thanks to [Yang Tuấn Anh](https://www.yangtuananh.dev) for the valuable review. He helped me a lot with my first ever blog post.
